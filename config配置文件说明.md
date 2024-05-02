@@ -18,4 +18,4 @@ config.json是通用的配置数据文件
 "key": "o1zrmHAF",   //优选数据服务商提供的KEY     
 "data_server": 1, //优选数据服务商 1为monitor.gacjie.cn 2为stock.hostmonit.com     
 "integral": 99999999 //优选数据服务商提供的KEY对应的积分   
-}
+}    
