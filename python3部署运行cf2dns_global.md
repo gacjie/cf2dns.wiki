@@ -46,7 +46,9 @@ mv default_domains.json domains.json
     
 ### 编辑修改配置    
 config domains配置文件通用，可直接上传插件部署配置生成的文件。    
+[config配置文件说明.md](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/config配置文件说明.md)     
 nano config.json      
+[domains配置文件说明.md](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/config配置文件说明.md)    
 nano domains.json   
    
 ### 运行脚本测试是否正常     
