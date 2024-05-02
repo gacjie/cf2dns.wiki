@@ -22,10 +22,11 @@ https://github.com/gacjie/cf2dns/releases/latest
 使用插件前请确保您的网站域名使用cname或saas方式接入，并且域名解析在dnspod、华为云、阿里云。   
 
 ### 安装插件   
-![cf2dnsinstall.png](https://www.baota.me/usr/uploads/2024/03/1665838300.png)
+
+![install_plugin.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/install_plugin.png)
 
 ### 配置DNS接口信息   
-![QQ截图20240315182825.png](https://www.baota.me/usr/uploads/2024/03/349052635.png)    
+![QQ截图20240315182825.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/set_dns_api.png)    
 IPV6&IPV4：同时开启IPV6&IPV4支持将会请求2次接口消耗双倍积分。    
 腾讯云密钥获取 https://console.cloud.tencent.com/cam/capi    
 阿里云密钥获取 https://help.aliyun.com/document_detail/53045.html?spm=a2c4g.11186623.2.11.2c6a2fbdh13O53 注意需要添加DNS控制权限 AliyunDNSFullAccess     
@@ -33,7 +34,7 @@ IPV6&IPV4：同时开启IPV6&IPV4支持将会请求2次接口消耗双倍积分�
 解析数量：这个是每个线路解析的IP，更移动联通电信三条线路。DNSPOD免费版只支持单线路2个IP，华为阿里可以设置5个    
 
 ### 国际版配置   
-![region.png](https://www.baota.me/usr/uploads/2024/03/2105208544.png)
+![region.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/International.png)
 由于我没有国际版账户，因此没法开发测试，已知阿里云华为云可以把地域改为账号所在地域即可使用国际版账号。    
 华为云可用地区区域代码   
 https://developer.huaweicloud.com/endpoint?DNS   
@@ -41,22 +42,21 @@ https://developer.huaweicloud.com/endpoint?DNS
 https://help.aliyun.com/document_detail/2355662.html?spm=a2c4g.2355663.0.0.6a5e1e84twtIER   
 
 ### 网站域名   
-![domane.png](https://www.baota.me/usr/uploads/2024/03/3652049595.png)   
+![domane.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/domain.png)   
 
 默认的域名为示例域名，请自行删除。   
 域名必须提前添加接入到您使用的NS解析服务商。   
 
 ### 配置IP数据服务商      
-![datas.png](https://www.baota.me/usr/uploads/2024/03/598555782.png)    
+![datas.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/set_data_api.png)    
 CDN服务商：GacJieMonitor数据接口支持CloudFlare、CloudFront、Gcore。HostMonit只支持CloudFlare。    
 数据服务商：GacJieMonitor(monitor.gacjie.cn)，HostMonit(hostmonit.com)。    
 KEY：KEY字段为数据接口的授权KEY，默认o1zrmHAF为免费KEY可永久免费使用。   
-GacJieMonitor付费KEY购买请加Q群699927761联系群主，以获得独享优选IP。   
 积分：保存时自动从接口获取积分余额数据。   
 
 ### 设置计划任务    
-![crontab.png](https://www.baota.me/usr/uploads/2024/03/80083366.png)    
-![updata.png](https://www.baota.me/usr/uploads/2024/03/2189480682.png)    
+![crontab.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/crontab.png)    
+![updata.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/updata.png)    
 插件不会自动配置计划任务    
 请配置好插件设置以及需要更新的域名后自行手动添加到宝塔计划任务中    
 脚本命令：btpython /www/server/panel/plugin/cf2dns/cf2dns.py    
