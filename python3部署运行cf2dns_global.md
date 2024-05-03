@@ -1,6 +1,7 @@
 ### 简单介绍   
 cf2dns基于python3编写的脚本。   
 理论上支持任何python3运行环境。   
+使用本教程前请先查看文章 [CloudFlare SAAS(cname) 接入网站域名](https://www.baota.me/post-413.html) 使用SAAS功能接入后再查看本教程操作。   
 
 ### 准备事项    
 由于debian11 系统自带python3.9。   
