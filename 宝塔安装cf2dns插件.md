@@ -4,7 +4,7 @@
 
 ### 准备事项
 
-使用本教程前请先查看文章 [CloudFlare SAAS(cname) 接入网站域名](/post-413.html) 使用SAAS功能接入后再查看本教程操作。   
+使用本教程前请先查看文章 [CloudFlare SAAS(cname) 接入网站域名](https://www.baota.me/post-413.html) 使用SAAS功能接入后再查看本教程操作。   
 
 **域名**    
 请将您的域名ns服务商修改更换为，腾讯云、阿里云、华为云国内版。   
