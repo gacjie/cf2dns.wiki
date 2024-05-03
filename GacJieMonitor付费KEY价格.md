@@ -1,5 +1,5 @@
 GacJieMonitor(monitor.gacjie.cn)原本只是想做个公益优选cname地址。    
-经过更新目前每15分钟会为大家免费提供3组IP。     
+经过多次更新目前每15分钟会为大家免费提供3组IP。     
 一般来讲免费的足够用，并不需要购买付费key。    
 1.公共cname域名    
 *.cloudflare.182682.xyz     
