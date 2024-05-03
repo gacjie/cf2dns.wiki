@@ -1,5 +1,6 @@
 ### 简单介绍   
 GitHub Actions 运行可解决部分系统环境无法部署的问题。      
+使用本教程前请先查看文章 [CloudFlare SAAS(cname) 接入网站域名](https://www.baota.me/post-413.html) 使用SAAS功能接入后再查看本教程操作。     
 
 ### 获取 SecretId、SecretKey 对接信息。       
 腾讯云密钥获取 https://console.cloud.tencent.com/cam/capi            
