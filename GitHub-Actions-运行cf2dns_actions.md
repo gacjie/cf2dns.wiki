@@ -10,7 +10,7 @@ GitHub Actions 运行可解决部分系统环境无法部署的问题。
 ### 隐私说明     
 Fork后的项目无法设置为私有模式。     
 因此任何人可以公开查看Actions内带有域名的任务日志。    
-目前还在想办法解决隐私问题。     
+如果不想显示域名，可自行修改代码屏蔽，或者重新部署私有仓库。 
 
 ### Fork项目到自己的仓库      
 ![fork.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/fork.png)         
