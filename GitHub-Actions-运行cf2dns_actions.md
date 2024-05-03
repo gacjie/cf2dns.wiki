@@ -7,6 +7,11 @@ GitHub Actions 运行可解决部分系统环境无法部署的问题。
 阿里云密钥获取 https://help.aliyun.com/document_detail/53045.html?spm=a2c4g.11186623.2.11.2c6a2fbdh13O53 注意需要添加DNS控制权限 AliyunDNSFullAccess        
 华为云后台获取 https://support.huaweicloud.com/devg-apisign/api-sign-provide-aksk.html         
 
+### 隐私说明
+Fork后的项目无法设置为私有模式。
+因此任何人可以公开查看Actions内带有域名的任务日志。
+目前还在想办法解决隐私问题。
+
 ### Fork项目到自己的仓库      
 ![fork.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/fork.png)         
 
