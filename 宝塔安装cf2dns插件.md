@@ -32,8 +32,11 @@ IPV6&IPV4：同时开启IPV6&IPV4支持将会请求2次接口消耗双倍积分�
 阿里云密钥获取 https://help.aliyun.com/document_detail/53045.html?spm=a2c4g.11186623.2.11.2c6a2fbdh13O53 注意需要添加DNS控制权限 AliyunDNSFullAccess     
 华为云后台获取 https://support.huaweicloud.com/devg-apisign/api-sign-provide-aksk.html     
 解析数量：这个是每个线路解析的IP，更移动联通电信三条线路。DNSPOD免费版只支持单线路2个IP，华为阿里可以设置5个    
-
+   
 ### 国际版配置   
+   
+提示：cf2dns1.5插件版开始增加区域选项 选择对应的区域即可   
+   
 ![region.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/International.png)
 由于我没有国际版账户，因此没法开发测试，已知阿里云华为云可以把地域改为账号所在地域即可使用国际版账号。    
 华为云可用地区区域代码   
@@ -50,7 +53,7 @@ https://help.aliyun.com/document_detail/2355662.html?spm=a2c4g.2355663.0.0.6a5e1
 ### 配置IP数据服务商      
 ![datas.png](https://raw.githubusercontent.com/wiki/gacjie/cf2dns/image/set_data_api.png)    
 CDN服务商：GacJieMonitor数据接口支持CloudFlare、CloudFront、Gcore。HostMonit只支持CloudFlare。    
-数据服务商：GacJieMonitor(monitor.gacjie.cn)，HostMonit(hostmonit.com)。    
+数据服务商：GacJieMonitor(monitor.gacjie.cn)，HostMonit(hostmonit.com)，345673.xyz(345673.xyz)。    
 KEY：KEY字段为数据接口的授权KEY，默认o1zrmHAF为免费KEY可永久免费使用。   
 积分：保存时自动从接口获取积分余额数据。   
 
